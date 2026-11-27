@@ -1,5 +1,4 @@
 # Is the Earth Predictable? A Statistical Study of Global Earthquakes and Tsunami Risk
-**Intermediate report - Probability and Statistics**
 
 **Research team**
 - Vitalii Voloskyi
